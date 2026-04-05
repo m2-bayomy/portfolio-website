@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Subtle background texture */
+body {
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(182, 125, 90, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 80% 10%, rgba(54, 56, 37, 0.35), transparent 55%),
+    #070a07;
+}
