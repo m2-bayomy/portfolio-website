@@ -34,7 +34,7 @@ export default function Contact() {
           </a>
 
           <a
-            href="https://github.com/mofahmyyy778"
+            href="https://github.com/mofahmy737"
             target="_blank"
             rel="noreferrer"
             className="rounded-2xl px-5 py-3 border border-white/10 bg-white/5 hover:bg-white/10 text-sand font-semibold transition inline-flex items-center gap-2"

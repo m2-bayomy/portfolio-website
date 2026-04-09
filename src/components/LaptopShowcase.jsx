@@ -37,6 +37,17 @@ export default function LaptopShowcase() {
         bullets: ["Ratings & reviews", "Search/sort UX", "Nearest restaurants map"],
       },
       {
+        title: "BookBridge",
+        subtitle: "Peer-to-peer marketplace with social reading",
+        tags: ["Next.js", "Supabase", "Marketplace"],
+        accent: "from-moss/35 to-clay/25",
+        bullets: [
+          "Auth + profile support",
+          "Book discovery, listings, and detail flows",
+          "Social feed and chat inbox",
+        ],
+      },
+      {
         title: "El-Leithy Website",
         subtitle: "Modern brand site + gallery",
         tags: ["React", "UI", "Responsive"],

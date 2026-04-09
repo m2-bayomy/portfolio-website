@@ -6,7 +6,7 @@ export const projects = [
     description:
       "An AI system that converts children’s story scripts into multi-character, emotionally expressive audiobooks using dialogue parsing, emotion detection, voice assignment, and automated stitching.",
     links: {
-      github: "https://github.com/mostafafahmy/ehkeely",
+      github: "https://github.com/m2-bayomy/tell-me-DSP-.git",
       demo: "#",
     },
     highlights: [
@@ -41,14 +41,30 @@ export const projects = [
     highlights: ["Restaurant list + sorting", "Reviews and ratings UI", "Map-based discovery"],
   },
   {
+    title: "BookBridge",
+    subtitle: "Peer-to-peer book marketplace with a social reading layer",
+    tags: ["Next.js", "Supabase", "Marketplace", "Social Reading"],
+    description:
+      "BookBridge is a responsive full-stack book marketplace and community web app built with Next.js, TypeScript, Tailwind CSS, and Supabase.",
+    links: {
+      github: "https://github.com/mofahmy737/BookBridge.git",
+      demo: "#",
+    },
+    highlights: [
+      "Email/password authentication with profile support",
+      "Discovery, listing, and book detail flows for buying and selling",
+      "Social feed and chat inbox for book-related community activity",
+    ],
+  },
+  {
     title: "El-Leithy Website",
     subtitle: "Modern business website for finishing/coatings brand presence",
     tags: ["React", "CSS", "Responsive UI"],
     description:
       "A modern marketing website to showcase services, gallery projects, and brand identity — designed for clean presentation and mobile responsiveness.",
     links: {
-      github: "https://github.com/mostafafahmy/el-leithy-website",
-      demo: "#",
+      github: "https://github.com/mofahmy737/el-leithy-website.git",
+      demo: "https://m2-bayomy.github.io/el-leithy-website/",
     },
     highlights: ["Gallery experience", "Brand-focused UI", "Responsive layout"],
   },
